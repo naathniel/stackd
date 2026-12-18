@@ -1,128 +1,123 @@
-<p align="center">
-  <img src="build/icon.png" alt="Stackd logo" width="120">
-</p>
+<div align="center">
 
-<h1 align="center">STACKD</h1>
+<img src="build/icon.png" alt="Stackd" width="96">
 
-<p align="center"><b>Every game. One launcher.</b></p>
+# stackd
 
-<p align="center">
-  A clean, glassy Windows game library that pulls all your games into one place, no matter where you got them.<br>
-  Drop in any .exe, get real cover art automatically, and launch everything from one window.
-</p>
+**Your whole game library, on one shelf.**
 
-<p align="center">
-  <a href="https://github.com/naathniel/stackd/releases/latest/download/Stackd-Setup.exe"><b>Download Stackd for Windows</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/naathniel/stackd/releases/latest">View release notes & all downloads</a>
-</p>
+Steam, Epic, GOG, Xbox, Riot, that random .exe on your D: drive.<br>
+Stackd puts them all in one good-looking launcher.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows11&logoColor=white" alt="Platform">
-  <img src="https://img.shields.io/badge/Cost-Free%20%26%20No%20Accounts-0068E8?style=flat-square" alt="Cost">
-  <img src="https://img.shields.io/badge/Built%20with-Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Built with Electron">
-  <img src="https://img.shields.io/badge/License-MIT-34D399?style=flat-square" alt="License: MIT">
-</p>
+<a href="https://github.com/naathniel/stackd/releases/latest/download/Stackd-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-0068E8?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows"></a>
 
-## Quick download & install
+<img src="https://img.shields.io/github/v/release/naathniel/stackd?style=flat-square&label=version&color=4CC9FF" alt="Latest version">
+<img src="https://img.shields.io/github/downloads/naathniel/stackd/total?style=flat-square&color=0068E8" alt="Downloads">
+<img src="https://img.shields.io/badge/license-MIT-34D399?style=flat-square" alt="MIT license">
 
-1. Click **[Download Stackd for Windows](https://github.com/naathniel/stackd/releases/latest/download/Stackd-Setup.exe)**.
-2. Run the installer. It installs for your user account only, so there's no admin prompt, and adds Start menu and desktop shortcuts.
-3. Hit **Add game** (or drop an .exe anywhere in the window) and you're set.
+<br><br>
 
-> Stackd isn't code-signed yet, so Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+<img src="docs/screenshots/library.png" alt="Stackd library" width="900">
 
-<p align="center">
-  <img src="docs/screenshots/library.png" alt="Stackd library view" width="900">
-</p>
+</div>
 
-## Why Stackd?
+<br>
 
-Your games are scattered across Steam, Epic, GOG, Xbox, Battle.net, Riot, and random folders full of standalone .exe files. Every store wants you in its own launcher.
+## How it works
 
-Stackd puts them all on one shelf:
+| 1. Drop it in | 2. It figures it out | 3. Art fills itself in | 4. Play |
+| :-- | :-- | :-- | :-- |
+| Drag any `.exe`, shortcut, `.bat` or `.cmd` onto the window. | Name, publisher, icon and store are read straight from the file. | Cover, banner and logo are matched from SteamGridDB. | Double-click and go. Stackd gets out of the way while you play. |
 
-- **Any game, any store.** If it has an .exe, .bat, .cmd, or a shortcut, it goes in your library.
-- **Looks good without effort.** Covers, banners, and logos are matched automatically from SteamGridDB.
-- **Private and local.** No accounts, no telemetry, no cloud. Your library lives on your PC.
-- **Out of your way.** Stackd minimizes when you launch a game and comes back when you quit. Nothing runs in the background when it's closed.
+## What you get
 
-## Features
+**A library that actually looks good.** Frosted glass panels, real cover art, and a background glow that shifts to match whatever game you have selected.
 
-### Library & launching
-- **Add anything** - Pick or drag in an `.exe`, `.lnk` shortcut, `.bat`, or `.cmd`. Shortcuts are resolved to their real target, arguments, and working folder.
-- **Auto-detection** - Reads the game's name, publisher, and icon straight from the executable, and recognizes Steam, Epic, GOG, Xbox, Ubisoft, EA, Battle.net, and Riot install folders.
-- **Launch options** - Per-game launch arguments, working directory, and an optional **Run as administrator** toggle.
-- **Jump back in** - Your three most recent games sit at the top of the library, one click from playing.
-- **Double-click to play** - Or hit the big Play button in the details panel.
+**Every launcher, one place.** Stackd doesn't care where a game came from. If it runs, it goes on the shelf. Shortcuts are resolved to their real target, arguments and working folder automatically.
 
-### Artwork
-- **SteamGridDB integration** - Search and match games, then pick covers, banners, logos, and icons from community artwork.
-- **Auto-picked art** - When you add a game, Stackd finds the best match and fills in cover, banner, and logo for you. Change any of them in a click.
-- **Upload your own** - PNG, JPG, WebP, GIF, or ICO for any art slot.
-- **Smart fallbacks** - No art? You still get a clean color tile with the game's own icon and name.
+**Playtime that's right.** Tracks total hours, sessions and last played. If your .exe is only a launcher, point Stackd at the real game process and the hours still count.
 
-### Playtime & stats
-- **Playtime tracking** - Total time, sessions, and last played for every game.
-- **Launcher-aware** - If your .exe is just a launcher that opens the real game, set **Process to track** so playtime still counts correctly.
-- **Live status** - A "Playing" badge and running timer while a game is open.
-- **Library stats** - Game count, total install size, and total playtime in the sidebar. Install size is calculated in the background.
+**Your way of sorting things.** Favorites, hidden games, and your own collections. Search instantly, sort by recent, name, playtime or date added, and switch between cover grid and compact list. Stackd remembers where you left off.
 
-### Organizing
-- **Filters** - All games, Recently played, Favorites, and Hidden.
-- **Collections** - Make your own groups (Co-op nights, Shooters, whatever) and move games in and out from the right-click menu.
-- **Search & sort** - Instant search, sorted by recently played, name, playtime, or date added.
-- **Grid or list view** - Big cover art, or a compact table with playtime and last played.
-- **Remembers you** - Your last filter, sort, view, and selected game are restored every time you open Stackd.
+**Per-game launch control.** Custom launch arguments, working directory, and run as administrator, all per game.
 
-### Quality of life
-- **Right-click menu** - Play, favorite, edit, open file location, change collection, hide, or remove.
-- **Keyboard shortcuts** - `Ctrl+N` add a game, `Ctrl+F` search, `Esc` close any menu or window, `Enter` to confirm.
-- **Drag and drop** - Drop an .exe anywhere on the window to add it.
-- **Glass UI** - Frosted panels with a background glow that shifts to match the selected game.
-- **Reduced motion** - Animations turn off automatically if you have reduced motion enabled in Windows.
+**Nothing in the background.** No accounts, no telemetry, no tray service. Close Stackd and it's gone.
 
-## Getting a SteamGridDB API key
+## Keyboard
 
-Artwork search needs a free SteamGridDB key. It takes about a minute:
+| Keys | Does |
+| :-- | :-- |
+| `Ctrl` `N` | Add a game |
+| `Ctrl` `F` | Search your library |
+| `Enter` | Confirm the open window |
+| `Esc` | Close any menu or window |
+| Double-click | Play |
+| Right-click | Favorite, edit, collections, hide, remove |
 
-1. Sign in at [steamgriddb.com](https://www.steamgriddb.com) (Steam login works).
-2. Go to **[Preferences > API](https://www.steamgriddb.com/profile/preferences/api)** and generate a key.
-3. Paste it into Stackd under **Settings**, or right in the **Add game** window.
+## Setting up artwork
 
-Without a key, Stackd works fine. You just upload your own artwork instead.
+Stackd pulls art from [SteamGridDB](https://www.steamgriddb.com), which needs a free API key:
 
-## Build from source
+1. Log in at steamgriddb.com (your Steam account works)
+2. Open [Preferences, API](https://www.steamgriddb.com/profile/preferences/api) and generate a key
+3. Paste it into Stackd's **Settings**, or straight into the **Add game** window
 
-Requires [Node.js](https://nodejs.org) 20 or newer.
+No key? Upload your own images for any game, or let Stackd use a clean color tile with the game's icon.
+
+## FAQ
+
+<details>
+<summary><b>Windows says it protected my PC. Is Stackd safe?</b></summary>
+<br>
+Stackd isn't code-signed yet, so SmartScreen flags it the first time. Click <b>More info</b>, then <b>Run anyway</b>. The full source is right here if you want to check it or build it yourself.
+</details>
+
+<details>
+<summary><b>Does it replace Steam or Epic?</b></summary>
+<br>
+No. Stackd launches the game's own executable. If a game needs its store running (most Steam games do), that store still opens in the background like it normally would.
+</details>
+
+<details>
+<summary><b>My playtime isn't counting.</b></summary>
+<br>
+Some games start through a small launcher that closes right away. Open <b>Edit</b> on the game and set <b>Process to track</b> to the real game's exe name, for example <code>GTA5.exe</code>.
+</details>
+
+<details>
+<summary><b>Where is my library saved?</b></summary>
+<br>
+In <code>%APPDATA%\Stackd</code>. Uninstalling doesn't touch it, so a reinstall brings everything back. You can open it from <b>Settings, Open data folder</b>.
+</details>
+
+<details>
+<summary><b>Does it need admin to install?</b></summary>
+<br>
+No. It installs for your user only, with Start menu and desktop shortcuts, and shows up in Apps & features for uninstalling.
+</details>
+
+## Build it yourself
+
+Needs [Node.js](https://nodejs.org) 20+.
 
 ```bash
 git clone https://github.com/naathniel/stackd.git
 cd stackd
 npm install
-npm start
+npm start          # run it
+npm run dist       # build the installer into dist/
 ```
 
-To build the Windows installer and a portable .exe into `dist/`:
+## Bugs & ideas
 
-```bash
-npm run dist
-```
+[Open an issue](https://github.com/naathniel/stackd/issues/new) for anything broken or anything you want added.
 
-## Where your data lives
+## Credits
 
-Your library, settings, and downloaded artwork are stored in `%APPDATA%\Stackd`. Uninstalling Stackd leaves this folder alone, so reinstalling brings everything back. Open it anytime from **Settings > Open data folder**.
+Built with [Electron](https://www.electronjs.org). Icons by [Lucide](https://lucide.dev). Artwork from the [SteamGridDB](https://www.steamgriddb.com) community. Fonts are [Inter](https://rsms.me/inter/) and [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk).
 
-## Feedback & suggestions
+<br>
 
-Have an idea? [Open a feature request](https://github.com/naathniel/stackd/issues/new?labels=enhancement) or upvote [existing suggestions](https://github.com/naathniel/stackd/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc).
-
-Found a bug? [Report it here](https://github.com/naathniel/stackd/issues/new?labels=bug).
-
-## License
-
-[MIT License](LICENSE) - Published by [naathniel](https://github.com/naathniel).
-
-You're free to use, modify, and share Stackd, including in your own projects. Just keep the copyright notice and license text with any copy.
-
-Artwork is provided by [SteamGridDB](https://www.steamgriddb.com) and belongs to its respective creators.
+<div align="center">
+<sub>MIT licensed. Made by <a href="https://github.com/naathniel">naathniel</a>.</sub>
+</div>
