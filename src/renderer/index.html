@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' stackd: https: data:; font-src 'self'; connect-src 'self'">
+<title>Stackd</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/lucide.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3" id="tint"></div>
+</div>
+
+<header class="titlebar">
+  <div class="drag"></div>
+  <div class="winctl">
+    <button type="button" id="win-min" title="Minimize" aria-label="Minimize"><i data-lucide="minus"></i></button>
+    <button type="button" id="win-max" title="Maximize" aria-label="Maximize"><i data-lucide="square"></i></button>
+    <button type="button" id="win-close" class="close" title="Close" aria-label="Close"><i data-lucide="x"></i></button>
+  </div>
+</header>
+
+<div class="app">
+  <nav class="sidebar glass" aria-label="Library">
+    <div class="brand">
+      <img src="assets/logo.png" alt="">
+      <span>Stackd</span>
+    </div>
+    <div class="side-body">
+      <span class="label">Library</span>
+      <div id="nav"></div>
+      <div class="label-row">
+        <span class="label">Collections</span>
+        <button type="button" class="icon-btn" id="new-col" title="New collection" aria-label="New collection"><i data-lucide="plus"></i></button>
+      </div>
+      <form class="newcol" id="newcol-form" hidden>
+        <input class="field" id="newcol-input" maxlength="40" placeholder="Collection name" aria-label="Collection name" autocomplete="off">
+      </form>
+      <div id="cols"></div>
+    </div>
+    <div class="side-foot">
+      <div class="stat"><span>Games</span><b class="num" id="stat-count">0</b></div>
+      <div class="stat"><span>Library size</span><b class="num" id="stat-size">0 GB</b></div>
+      <div class="stat"><span>Total playtime</span><b class="num" id="stat-time">0 h</b></div>
+      <button type="button" class="nav-item" id="open-settings"><i data-lucide="settings"></i><span class="name">Settings</span></button>
+    </div>
+  </nav>
+
+  <main class="library glass scroll" id="library">
+    <div class="toolbar">
+      <label class="search">
+        <i data-lucide="search"></i>
+        <input class="field" type="search" id="search" placeholder="Search your library" aria-label="Search games" maxlength="60" autocomplete="off">
+      </label>
+      <select class="field" id="sort" aria-label="Sort games">
+        <option value="recent">Recently played</option>
+        <option value="name">Name</option>
+        <option value="playtime">Playtime</option>
+        <option value="added">Date added</option>
+      </select>
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" data-view="grid" title="Grid view" aria-label="Grid view"><i data-lucide="layout-grid"></i></button>
+        <button type="button" data-view="list" title="List view" aria-label="List view"><i data-lucide="list"></i></button>
+      </div>
+      <button type="button" class="btn primary add" id="add-game"><i data-lucide="plus"></i>Add game<span class="kbd">Ctrl N</span></button>
+    </div>
+    <section class="jump" id="jump" hidden></section>
+    <div class="list-head" id="list-head">
+      <h1 id="heading">All games</h1>
+      <span class="num" id="count"></span>
+    </div>
+    <div id="games"></div>
+  </main>
+
+  <aside class="details glass scroll" id="details" aria-label="Game details"></aside>
+</div>
+
+<div id="modal-root"></div>
+<div id="menu-root"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="dropveil" id="dropveil" hidden><div><i data-lucide="file-plus"></i>Drop to add game</div></div>
+</body>
+</html>
